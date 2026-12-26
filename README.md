@@ -1,10 +1,10 @@
 ![Shadow — Yazılım, arayüz ve araçlar](shadow.png)
 
-Arka planda çalışan sistemler ve onları kullanmayı kolaylaştıran arayüzler geliştiriyorum. En sevdiğim kısım, her gün tekrarlanan beş adımı tek tıkla yapılır hâle getirmek.
+Masaüstü uygulamaları ve otomasyon araçları geliştiriyorum. Bir işi her gün aynı beş adımla yapıyorsam, altıncı gün muhtemelen onun için bir araç yazıyorum.
 
-`C#`　`WPF`　`Rust`　`PowerShell`
+![C# ile uygulama, WPF ile arayüz, Rust ile sistem geliştirme ve PowerShell ile otomasyon](araclar.svg)
 
----
+### Öne çıkan proje
 
 <table>
 <tr>
@@ -26,6 +26,14 @@ Discord’u kendi uygulamasından kullanırken VEYRO bağlantıyı arka planda y
 </td>
 </tr>
 </table>
+
+### VEYRO’dan üç tasarım kararı
+
+| | Kullanıcı ne görüyor? |
+| :--- | :--- |
+| **Bağlantı** | Ana ekranda bilgisayar ile Discord arasındaki bağlantıyı gösteren hareketli bir köprü. |
+| **Sorun kontrolü** | Windows ile başlatma, eksik dosyalar ve olası çakışmalar için tek ekran. |
+| **Güncelleme** | Yeni sürüm doğrulandığında kurulumu başlatabilir veya görüşmen bitene kadar erteleyebilirsin. |
 
 ### Bir ayrıntı gözüne takıldı mı?
 
