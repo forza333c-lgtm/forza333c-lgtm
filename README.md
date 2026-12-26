@@ -1,6 +1,6 @@
-![Shadow — Windows masaüstü yazılımları](shadow.png)
+![Shadow — Yazılım, arayüz ve araçlar](shadow.png)
 
-Windows için masaüstü uygulamaları geliştiriyorum. En sevdiğim iş, arka planda onlarca adım süren bir işlemi ekranda tek tıkla yapılır hâle getirmek.
+Arka planda çalışan sistemler ve onları kullanmayı kolaylaştıran arayüzler geliştiriyorum. En sevdiğim kısım, her gün tekrarlanan beş adımı tek tıkla yapılır hâle getirmek.
 
 `C#`　`WPF`　`Rust`　`PowerShell`
 
@@ -19,9 +19,9 @@ Windows için masaüstü uygulamaları geliştiriyorum. En sevdiğim iş, arka p
 
 Discord’u kendi uygulamasından kullanırken VEYRO bağlantıyı arka planda yönetir.
 
-Şu sıralar Windows açılışında VEYRO’nun daha kararlı çalışmasına ve bağlantı sorunlarının daha kolay anlaşılmasına odaklanıyorum.
+Şu sıralar VEYRO’nun Windows ile birlikte sessizce başlaması ve bağlantı koptuğunda nedenini açıkça göstermesi üzerinde çalışıyorum.
 
-**[Son sürümü indir](https://github.com/forza333c-lgtm/veyro/releases/latest)**　·　[Sürüm notları](https://github.com/forza333c-lgtm/veyro/releases)
+**[Projeyi incele](https://github.com/forza333c-lgtm/veyro)**　·　[Sürüm notları](https://github.com/forza333c-lgtm/veyro/releases)
 
 </td>
 </tr>
