@@ -1,31 +1,34 @@
-<h1 align="center">Merhaba, ben Shadow.</h1>
+![Shadow — Windows masaüstü yazılımları](shadow.png)
 
-<p align="center">
-  Windows için günlük kullanımı kolaylaştıran araçlar geliştiriyorum.
-</p>
+Windows için masaüstü uygulamaları geliştiriyorum. En sevdiğim iş, arka planda onlarca adım süren bir işlemi ekranda tek tıkla yapılır hâle getirmek.
 
-<p align="center">
-  <a href="https://github.com/forza333c-lgtm/veyro">Projem</a> ·
-  <a href="https://github.com/forza333c-lgtm/veyro/releases/latest">Son sürüm</a> ·
-  <a href="https://github.com/forza333c-lgtm/veyro/issues">Geri bildirim</a>
-</p>
+`C#`　`WPF`　`Rust`　`PowerShell`
 
 ---
 
-## Üzerinde çalıştığım proje
-
-<a href="https://github.com/forza333c-lgtm/veyro">
-  <img align="left" width="64" alt="VEYRO" src="https://raw.githubusercontent.com/forza333c-lgtm/veyro/main/docs/images/logo.svg">
-</a>
+<table>
+<tr>
+<td width="54%" valign="middle">
+<a href="https://github.com/forza333c-lgtm/veyro"><img src="https://raw.githubusercontent.com/forza333c-lgtm/veyro/main/docs/images/ekran-ana.png" alt="VEYRO’nun ana penceresi" width="100%"></a>
+</td>
+<td valign="middle">
 
 ### [VEYRO](https://github.com/forza333c-lgtm/veyro)
 
-Windows 10 ve 11’de Discord’a bağlanmanıza yardımcı olan ücretsiz bir masaüstü uygulaması. VEYRO arka planda çalışırken Discord’u alıştığınız gibi kullanabilirsiniz.
+**Windows 10 / 11 · 64 bit · Ücretsiz**
 
-## Nasıl çalışıyorum?
+Discord’u kendi uygulamasından kullanırken VEYRO bağlantıyı arka planda yönetir.
 
-Bir aracın ilk açılışına özellikle dikkat ediyorum. Kullanıcı nereden başlayacağını anlayabiliyor mu? Bir şey ters gittiğinde ekrandaki mesaj ne yapacağını söylüyor mu?
+Şu sıralar Windows açılışında VEYRO’nun daha kararlı çalışmasına ve bağlantı sorunlarının daha kolay anlaşılmasına odaklanıyorum.
 
-Kendi bilgisayarımda fark etmediğim ayrıntıları çoğu zaman kullanıcılar gösteriyor. Bir adım kafa karıştırdıysa veya beklediğiniz gibi çalışmadıysa [bana yazabilirsiniz](https://github.com/forza333c-lgtm/veyro/issues/new). Kısa bir örnek bile çok işime yarar.
+**[Son sürümü indir](https://github.com/forza333c-lgtm/veyro/releases/latest)**　·　[Sürüm notları](https://github.com/forza333c-lgtm/veyro/releases)
 
-**Kullandığım teknolojiler** · C# · WPF · Rust · PowerShell
+</td>
+</tr>
+</table>
+
+### Bir ayrıntı gözüne takıldı mı?
+
+Bir düğmenin ne işe yaradığını anlamak için iki kez baktıysan onu da duymak isterim. Hangi adımda takıldığını birkaç kelimeyle anlatman yeterli.
+
+[Hata bildir veya fikir paylaş →](https://github.com/forza333c-lgtm/veyro/issues/new)　·　[Açık konulara göz at](https://github.com/forza333c-lgtm/veyro/issues)
